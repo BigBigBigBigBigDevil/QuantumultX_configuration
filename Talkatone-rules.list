@@ -1,15 +1,15 @@
 # 原地址 https://github.com/czy13724/Surge/blob/main/Modules/Talkatone.sgmodule
-HOST-SUFFIX,talkatone.com,全球
-HOST-SUFFIX,talkamobile.com,全球
-HOST-SUFFIX,tktn.at,全球
-HOST-SUFFIX,tktn.be,全球
-HOST-SUFFIX,cnt.tktn.be,全球
-HOST-SUFFIX,media.tenor.com,全球
-HOST-SUFFIX,mobilefuse.com,全球
-HOST-SUFFIX,agkn.com,全球
-HOST-SUFFIX,cohere.com,全球
-HOST-SUFFIX,crashlytics.com,全球
-HOST-SUFFIX,inmobi.com,全球
-HOST-SUFFIX,inner-active.mobi,全球
-HOST-SUFFIX,kochava.com,全球
+HOST-SUFFIX,talkatone.com,Default
+HOST-SUFFIX,talkamobile.com,Default
+HOST-SUFFIX,tktn.at,Default
+HOST-SUFFIX,tktn.be,Default
+HOST-SUFFIX,cnt.tktn.be,Default
+HOST-SUFFIX,media.tenor.com,Default
+HOST-SUFFIX,mobilefuse.com,Default
+HOST-SUFFIX,agkn.com,Default
+HOST-SUFFIX,cohere.com,Default
+HOST-SUFFIX,crashlytics.com,Default
+HOST-SUFFIX,inmobi.com,Default
+HOST-SUFFIX,inner-active.mobi,Default
+HOST-SUFFIX,kochava.com,Default
 
