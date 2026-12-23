@@ -1,6 +1,6 @@
 # grok
-host-keyword,xai,全球
-host-suffix,x.ai,全球
+host-keyword,xai,Default
+host-suffix,x.ai,Default
 #🔴REJECT
 HOST, hif-dliq.deepseek.com,REJECT
 HOST, sd-gl.xinqiucc.com, REJECT
