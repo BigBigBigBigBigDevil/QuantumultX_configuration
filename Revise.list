@@ -161,7 +161,6 @@ host-suffix,wheelroot.com,REJECT
 HOST,log-api.pangolin-sdk-toutiao-b.com,REJECT
 HOST,app-analytics-services.com,REJECT
 #🟢DIRECT
-HOST, httpdns.music.163.com, DIRECT
 HOST-SUFFIX, snssdk.com, DIRECT
 HOST-SUFFIX, cmpassport.com, DIRECT
 HOST-SUFFIX, imou.com, DIRECT
@@ -170,8 +169,6 @@ HOST-SUFFIX, icostapp.com, DIRECT
 HOST, p9-open-sign.onewsimg.com, DIRECT
 HOST, pingan-static.vhallyun.com,DIRECT
 HOST, m.qiyoujiage.com, DIRECT
-HOST,aedns.weixin.qq.com, DIRECT
-HOST,dns.weixin.qq.com.cn, DIRECT
 host-suffix,mockapi.io,DIRECT
 HOST-KEYWORD, react, DIRECT
 HOST,ant.design, DIRECT
